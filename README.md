@@ -22,7 +22,7 @@ I like understanding how things work under the hood: I'd rather implement backpr
 
 - Studying linear algebra, calculus, and probability for machine learning
 - Learning deep learning from the ground up: implementing each piece from scratch before moving to a framework
-- Learning Rust, Elixir, and Gleam, and going deeper into advanced data structures and algorithms
+- Going deeper into Rust, Elixir, and Gleam, and going deeper into advanced data structures and algorithms
 
 ## 💻 Tech Stack
 
